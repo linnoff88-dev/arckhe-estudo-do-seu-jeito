@@ -48,8 +48,8 @@ MODELO = r"""<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>__TITULO__ · guia de estudo</title>
 <style>
-:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;--ok:#4ade80;--bad:#f87171;--ink:#1a1206}
-body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#ffffff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#a16207;--ok:#15803d;--bad:#b91c1c}
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#FACC15;--ok:#4ade80;--bad:#f87171;--ink:#1a1206}
+body.light{--bg:#0a0a14;--bg2:#14141f;--card:#ffffff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#AA85B1;--ok:#15803d;--bad:#b91c1c}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.55 Inter,system-ui,sans-serif}
 h1,h2,h3,button,.tab{font-family:Sora,Inter,system-ui,sans-serif}
