@@ -1,8 +1,8 @@
 # estudo-do-seu-jeito
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -97,7 +97,7 @@ MêÂ©todos: ver e redesenhar êÂ· explicar em voz alta êÂ· exemplo 
 |---|---|---|
 | **Chat** (qualquer IA) | quem nêÂ£o quer instalar nada | `python3 -m estudo prompts` (8 prompts, PT/EN/ES) ou copie de `estudo/prompts/` |
 | **App visual** | o aluno | `guia.html`: abre no celular ou no computador, sem internet |
-| **Claude Code / Codex** | quem ensina e quer o agente fazendo o trabalho | skill em `skill/estudo-do-seu-jeito/` |
+| **Claude Code / Codex** | quem ensina e quer o agente fazendo o trabalho | skill em `skill/arckhe-estudo-do-seu-jeito/` |
 | **Jarvis (INTELECTO v2)** | quem jêÂ¡ tem o assistente | plugin `estudo`: 6 ferramentas |
 
 ---
@@ -123,7 +123,7 @@ python3 -m estudo prompts 1                       # planejar no chat
 python3 -m estudo semana anotacoes-aula-5.txt     # fonte da semana
 python3 -m estudo adicionar objetivos.json        # recusa questêÂ£o sem prova na fonte
 python3 -m estudo proximo --anotar                # mêÂ©todo de cada objetivo, com o porquêÂª
-python3 -m estudo guia                            # ~/.estudo-do-seu-jeito/guia.html
+python3 -m estudo guia                            # ~/.arckhe-estudo-do-seu-jeito/guia.html
 python3 -m estudo importar resultados.json        # o que o aluno fez no app
 python3 -m estudo plano-prova --data 2026-12-05
 ```
@@ -138,7 +138,7 @@ mkdir -p ~/.claude/skills && cp -r skill/estudo-do-seu-jeito ~/.claude/skills/
 
 Depois, dentro da pasta do kit: "use a skill estudo-do-seu-jeito e me ajude a montar o guia da minha filha".
 Sem a skill, funciona colando o prompt 3 (`python3 -m estudo prompts 3`). No Codex: peêÂ§a para ler o
-`skill/estudo-do-seu-jeito/SKILL.md` e seguir.
+`skill/arckhe-estudo-do-seu-jeito/SKILL.md` e seguir.
 
 ### Plugin do INTELECTO v2 (seu Jarvis)
 
@@ -201,6 +201,6 @@ MIT.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

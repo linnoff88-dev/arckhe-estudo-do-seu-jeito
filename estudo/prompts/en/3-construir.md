@@ -4,7 +4,7 @@ Open Claude Code (or Codex) in the `estudo-do-seu-jeito` folder and paste this. 
 
 ---
 
-Read this kit’s README.md and skill/estudo-do-seu-jeito/SKILL.md, and follow the 8-step formula.
+Read this kit’s README.md and skill/arckhe-estudo-do-seu-jeito/SKILL.md, and follow the 8-step formula.
 The plan I finalized in the chat is below. The source files are in [path to photos/PDFs].
 
 1. Create the subject with `python3 -m estudo nova "[subject name]"` and fill in the teacher and student details from the plan.

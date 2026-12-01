@@ -73,7 +73,7 @@ Métodos: observar y volver a dibujar · explicar en voz alta · ejemplo de la v
 |---|---|---|
 | **Chat** (cualquier IA) | quien no quiere instalar nada | `python3 -m estudo prompts --idioma es` (8 instrucciones, PT/EN/ES) o copia desde `estudo/prompts/` |
 | **App visual** | el estudiante | `guia.html`: se abre en el celular o la computadora, sin internet |
-| **Claude Code / Codex** | quien enseña y quiere que el agente haga el trabajo | skill en `skill/estudo-do-seu-jeito/` |
+| **Claude Code / Codex** | quien enseña y quiere que el agente haga el trabajo | skill en `skill/arckhe-estudo-do-seu-jeito/` |
 | **Jarvis (INTELECTO v2)** | quien ya tiene el asistente | plugin `estudo`: 6 herramientas |
 
 ---
@@ -99,7 +99,7 @@ python3 -m estudo prompts 1                       # planear en el chat
 python3 -m estudo semana anotacoes-aula-5.txt     # fuente de la semana
 python3 -m estudo adicionar objetivos.json        # rechaza preguntas sin evidencia en la fuente
 python3 -m estudo proximo --anotar                # método de cada objetivo, con el motivo
-python3 -m estudo guia                            # ~/.estudo-do-seu-jeito/guia.html
+python3 -m estudo guia                            # ~/.arckhe-estudo-do-seu-jeito/guia.html
 python3 -m estudo importar resultados.json        # lo que hizo el estudiante en la app
 python3 -m estudo plano-prova --data 2026-12-05
 ```
@@ -113,7 +113,7 @@ mkdir -p ~/.claude/skills && cp -r skill/estudo-do-seu-jeito ~/.claude/skills/
 ```
 
 Después, dentro de la carpeta del kit: «usa la skill estudo-do-seu-jeito y ayúdame a preparar la guía de mi hija».  
-Sin la skill, funciona pegando la instrucción 3 (`python3 -m estudo prompts 3`). En Codex: pídele que lea `skill/estudo-do-seu-jeito/SKILL.md` y siga sus instrucciones.
+Sin la skill, funciona pegando la instrucción 3 (`python3 -m estudo prompts 3`). En Codex: pídele que lea `skill/arckhe-estudo-do-seu-jeito/SKILL.md` y siga sus instrucciones.
 
 ### Plugin de INTELECTO v2 (tu Jarvis)
 

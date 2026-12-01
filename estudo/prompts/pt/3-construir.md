@@ -4,7 +4,7 @@ Abra o Claude Code (ou o Codex) na pasta do `estudo-do-seu-jeito` e cole. Cole o
 
 ---
 
-Leia o README.md e o skill/estudo-do-seu-jeito/SKILL.md deste kit e siga a fórmula de 8 passos.
+Leia o README.md e o skill/arckhe-estudo-do-seu-jeito/SKILL.md deste kit e siga a fórmula de 8 passos.
 O plano que fechei no chat está abaixo. Os arquivos das fontes estêo em [caminho das fotos/PDFs].
 
 1. Crie a matéria com `python3 -m estudo nova "[nome da matéria]"` e preencha professor e aluno pelo plano.

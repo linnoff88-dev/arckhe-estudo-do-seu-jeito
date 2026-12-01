@@ -5,7 +5,7 @@ Pega esto en Claude Code (o Codex), en la carpeta del kit; quien lo pega es el a
 
 ---
 
-Soy [nombre del alumno] y, a partir de hoy, me encargaré de mi guía de estudio por mi cuenta. Lee skill/estudo-do-seu-jeito/SKILL.md.
+Soy [nombre del alumno] y, a partir de hoy, me encargaré de mi guía de estudio por mi cuenta. Lee skill/arckhe-estudo-do-seu-jeito/SKILL.md.
 1. Ejecuta `python3 -m estudo passos` y explícame en 3 líneas en qué punto estoy.
 2. Te enviaré las fotos de la clase de esta semana: transcríbelas en fontes/, crea los objetivos y ejecuta `adicionar`.
 3. Importa mis resultados con `python3 -m estudo importar resultados.json` y muéstrame el marcador de los métodos.

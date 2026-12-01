@@ -5,7 +5,7 @@ Paste this into Claude Code (or Codex) in the kit folder; the student pastes it.
 
 ---
 
-I’m [student’s name], and starting today I’ll manage my study guide on my own. Read skill/estudo-do-seu-jeito/SKILL.md.
+I’m [student’s name], and starting today I’ll manage my study guide on my own. Read skill/arckhe-estudo-do-seu-jeito/SKILL.md.
 1. Run `python3 -m estudo passos` and explain in 3 lines where I am.
 2. I’ll send photos of this week’s class: transcribe them into fontes/, create the objectives, and run `adicionar`.
 3. Import my results with `python3 -m estudo importar resultados.json` and show me the methods scorecard.
