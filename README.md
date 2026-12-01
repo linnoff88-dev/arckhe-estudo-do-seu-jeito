@@ -1,6 +1,6 @@
 # estudo-do-seu-jeito
 
-[![Estudo do seu jeito](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-estudo-do-seu-jeito/guia/)
+[![Estudo do seu jeito](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-estudo-do-seu-jeito/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
